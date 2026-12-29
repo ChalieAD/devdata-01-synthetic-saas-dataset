@@ -14,6 +14,8 @@
 
 ---
 
+**Start exploring:** [SQL practice guide (seven verified queries)](docs/SQL_PRACTICE.md) · [Data quality report](docs/DATA_QUALITY_REPORT.md) · [Contribute](#contributing)
+
 ## Why I Created This Dataset
 
 When building prototypes, testing API endpoints, designing dashboards, or learning SQL, developers often rely on isolated mock rows or generic e-commerce toy datasets. These sources rarely capture the realities of multi-tenant B2B SaaS applications, such as:
@@ -279,6 +281,9 @@ You can explore the files, query them using Kaggle Notebooks, or download the co
 ---
 
 ## Contributing
+
+Two useful, scoped starter tasks are open: [SQLite importer](https://github.com/VedrajSingh21/devdata-01-synthetic-saas-dataset/issues/1) and [DuckDB analytics quickstart](https://github.com/VedrajSingh21/devdata-01-synthetic-saas-dataset/issues/2). Both are intended for genuine, reproducible contributions with no paid services or credentials.
+
 
 Contributions, feedback, and issue reports are welcome! If you find a data consistency bug, have a suggestion for additional business scenarios, or want to contribute import scripts for other databases (e.g., MySQL, SQLite, DuckDB), please feel free to open an issue or submit a pull request.
 
